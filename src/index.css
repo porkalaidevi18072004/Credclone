@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body {
+  background: radial-gradient(circle at top, #111 0%, #000 100%);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+.glow-btn {
+  background: white;
+  color: black;
+  border-radius: 999px;
+  transition: 0.3s;
+}
+
+.glow-btn:hover {
+  box-shadow: 0 0 20px white;
+  transform: scale(1.05);
+}
+
+
+.neon-text {
+  color: white;
+  text-shadow: 0 0 10px rgba(255,255,255,0.8);
+}
